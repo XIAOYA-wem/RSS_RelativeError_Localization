@@ -1,0 +1,18 @@
+﻿*.asv
+*.m~
+*.mex*
+*.mat
+*.fig
+*.log
+
+# MATLAB cache/build
+slprj/
+codegen/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Keep results directory, ignore generated content
+results/*
+!results/.gitkeep
